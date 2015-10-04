@@ -39,3 +39,9 @@ SharedPreferences settings = getSharedPreferences("setting", 0);
             int id = Integer.parseInt(settings.getString("n_id", ""));
 
         }
+
+3:长按菜单实现
+
+ItemOnLongClick（）
+
+onContextItemSelected（）
